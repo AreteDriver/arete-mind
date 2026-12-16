@@ -1,3 +1,11 @@
+# Arete Mind (formerly Animus)
+
+> **Retired in December 2026.** Development is paused. This repository preserves the experiments, tests, and design decisions. The installation and roadmap notes below describe the project as it was.
+
+The most useful lesson came from a run where both checks passed but the worker stopped before recording completion. Keeping those two outcomes separate made the failure visible. [Read the case study](https://aretedriver.github.io/arete-portfolio/#arete-mind-case-study).
+
+## Original project notes
+
 # Animus — An Intelligent Computing Environment You Own
 
 **Local-first AI infrastructure for modular, governed, and interoperable intelligent systems.**
